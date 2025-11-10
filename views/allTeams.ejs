@@ -1,0 +1,20 @@
+<%- include("header") -%>
+
+<div class="content">
+  <h2>List of all teams</h2>
+
+  <% if (data.teams && data.teams.length > 0) { %>
+    <% data.teams.forEach((team) => { %>
+      <h3>Team <%= team.Id %>: <%= team.Name %></h3>
+      <ul>
+        <li>Team ID: <%= team.Id %></li>
+        <li>Team Name: <%= team.Name %></li>
+      </ul>
+      <hr />
+    <% }); %>
+  <% } else { %>
+    <p>No teams found.</p>
+  <% } %>
+</div>
+
+<%- include("footer") -%>

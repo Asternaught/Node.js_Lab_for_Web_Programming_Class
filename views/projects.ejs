@@ -1,0 +1,21 @@
+<%- include("header") -%>
+<div class = "content">
+  <h2>List of all projects</h2>
+  <table border = "1">
+    <tr>
+      <% data.headers.forEach( (header) => { %>
+      <th><%= header %></th>
+      <% }); %>
+    </tr>
+    <% data.projects.forEach( (project) => { %>
+    <tr>
+      <td><%= project.Id %></td>
+      <td><%= project.Name %></td>
+      <td><%= (project.Team>0)?project.Team:'' %></td>
+      <td><%= project.Status %></td>
+    </tr>
+    <% }); %>
+  </table>
+  <br />
+</div>
+<%- include("footer") -%>

@@ -1,0 +1,12 @@
+<%- include("header") -%>
+
+<div class="content">
+  <h1 id="team">Get team information</h1>
+  <form action="/service/team" method="GET">
+    <label for="id">Enter a team ID and press submit:</label><br />
+    <input type="text" id="id" name="id" />
+    <input type="submit" value="Submit" />
+  </form>
+</div>
+
+<%- include("footer") -%>
